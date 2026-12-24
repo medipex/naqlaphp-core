@@ -1,5 +1,5 @@
 {
-    "name": "naqla/naqlaphp-core",
+    "name": "naqlasehia/naqlaphp-core",
     "description": "Core HTTP, database, CORS, localization, and helper library for NaqlaPHP backend APIs.",
     "type": "library",
     "license": "proprietary",
