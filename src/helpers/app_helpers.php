@@ -180,7 +180,10 @@ if (!function_exists('routes')) {
 
             sort($files);
             foreach ($files as $file) {
-                $routes[] = require $file;
+                $loaded = require $file;
+                if (is_array($loaded)) {
+                    array_push($routes, ...$loaded);
+                }
             }
         }
 
